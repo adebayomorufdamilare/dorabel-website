@@ -1,0 +1,11 @@
+# Only the website goes in this repo
+*
+!.gitignore
+!netlify.toml
+!README.md
+!site/
+!site/**
+!_build/
+!_build/build.py
+.DS_Store
+**/.DS_Store

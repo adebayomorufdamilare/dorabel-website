@@ -1,0 +1,12 @@
+# Dorabel: old addresses go to their new homes
+ErrorDocument 404 /404.html
+Options -Indexes
+DirectoryIndex index.html
+RewriteEngine On
+RewriteRule ^booking/?$ /quote/ [R=301,L]
+RewriteRule ^booking\.html$ /quote/ [R=301,L]
+RewriteRule ^contact/?$ /quote/ [R=301,L]
+RewriteRule ^contact\.html$ /quote/ [R=301,L]
+RewriteRule ^leave-review/?$ /review/ [R=301,L]
+RewriteRule ^leave-review\.html$ /review/ [R=301,L]
+RewriteRule ^(about|services)\.html$ /$1/ [R=301,L]

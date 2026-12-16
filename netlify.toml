@@ -1,0 +1,9 @@
+# Dorabel International website. The pages are prebuilt in site/ by _build/build.py.
+[build]
+  publish = "site"
+  command = ""
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

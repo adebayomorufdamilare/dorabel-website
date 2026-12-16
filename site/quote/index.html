@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get a price | Dorabel International</title>
+<meta name="description" content="Send the collection and delivery details and Dorabel replies with a fixed price and a collection time.">
+<link rel="canonical" href="https://dorabel.co.uk/quote/">
+<meta name="theme-color" content="#3a1c5a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dorabel International">
+<meta property="og:title" content="Get a price | Dorabel International">
+<meta property="og:description" content="Send the collection and delivery details and Dorabel replies with a fixed price and a collection time.">
+<meta property="og:url" content="https://dorabel.co.uk/quote/">
+<meta property="og:image" content="https://dorabel.co.uk/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Dorabel International, home"><img src="/assets/logo/logo-white-with-text.svg" alt="Dorabel International Limited" width="245" height="51"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="/services/">Services</a>
+      <a href="/about/">About</a>
+      <a class="tel" href="tel:+447949937023">07949 937023</a>
+      <a class="btn" href="/quote/" aria-current="page">Get a price</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="page-head"><div class="wrap">
+  <p class="crumbs"><a href="/">Home</a> / Get a price</p>
+  <h1>Get a fixed price</h1>
+  <p class="lede muted">Tell us where it&rsquo;s going and what it is. We reply with a price and a collection time, and nothing is booked until you say yes.</p>
+</div></div>
+<div class="wrap quote-layout" style="padding-bottom:96px">
+  <form data-validate data-mode="email" data-subject="Price request" novalidate>
+    
+    <fieldset>
+      <legend>The job</legend>
+      <div class="form-grid">
+        <div class="field full">
+          <label for="q-service">Service</label>
+          <select id="q-service" name="service" required><option value="">Choose one</option><option value="home">Residential moves</option><option value="office">Office moves</option><option value="same-day">Same-day courier</option><option value="man-van">Man and van</option><option value="other">Something else</option></select>
+          <p class="error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="q-from">Collection postcode</label>
+          <input id="q-from" name="from" data-kind="postcode" autocapitalize="characters" placeholder="LS1 4AP" required>
+          <p class="error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="q-to">Delivery postcode</label>
+          <input id="q-to" name="to" data-kind="postcode" autocapitalize="characters" placeholder="EC1A 1BB" required>
+          <p class="error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="q-date">Collection date</label>
+          <input id="q-date" name="date" type="date" required>
+          <p class="error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="q-time">Latest delivery time (optional)</label>
+          <input id="q-time" name="time" type="time">
+          <p class="error" aria-live="polite"></p>
+        </div>
+        <div class="field full">
+          <label for="q-what">What are we moving?</label><p class="hint" id="q-what-hint">Sizes and weights help. For example: a two-seater sofa, a double bed and about 15 boxes.</p>
+          <textarea id="q-what" name="what" required aria-describedby="q-what-hint"></textarea>
+          <p class="error" aria-live="polite"></p>
+        </div>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Where we send the price</legend>
+      <div class="form-grid">
+        <div class="field">
+          <label for="q-name">Your name</label>
+          <input id="q-name" name="name" autocomplete="name" required>
+          <p class="error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="q-company">Company (optional)</label>
+          <input id="q-company" name="company" autocomplete="organization">
+          <p class="error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="q-email">Email</label>
+          <input id="q-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+          <p class="error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="q-phone">Phone</label>
+          <input id="q-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+          <p class="error" aria-live="polite"></p>
+        </div>
+      </div>
+    </fieldset>
+    <button class="btn" type="submit">Send for a price</button>
+    <p class="muted" style="margin-top:16px;font-size:15px">We only use these details to price and run your job. See the <a href="/privacy/">privacy notice</a>.</p>
+    <div class="done" id="done" tabindex="-1" hidden style="margin-top:32px">
+      <h2>Your email is ready to send</h2>
+      <p>Your email app has opened with the details filled in. Press send and we&rsquo;ll reply. If nothing opened, email <a href="mailto:info@dorabel.co.uk">info@dorabel.co.uk</a> or call <a href="tel:+447949937023">07949 937023</a>.</p>
+    </div>
+  </form>
+  <aside class="aside-card">
+    <h2>In a hurry?</h2>
+    <p>For same-day jobs, ringing is quickest.</p>
+    <p><a class="big" href="tel:+447949937023">07949 937023</a></p>
+    <p><a href="mailto:info@dorabel.co.uk">info@dorabel.co.uk</a></p>
+    <p class="muted">8 Kestrel Grove, Boroughbridge, York YO51 9RX</p>
+  </aside>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img class="foot-logo" src="/assets/logo/logo-white-with-text.svg" alt="Dorabel International Limited" width="245" height="51">
+        <p>Same-day couriers, man and van, and home and office moves, from Boroughbridge, North Yorkshire.</p>
+      </div>
+      <div>
+        <h2>Services</h2>
+        <ul>
+          <li><a href="/services/#home">Residential moves</a></li>
+          <li><a href="/services/#office">Office moves</a></li>
+          <li><a href="/services/#same-day">Same-day courier</a></li>
+          <li><a href="/services/#man-van">Man and van</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="/about/">About Dorabel</a></li>
+          <li><a href="/quote/">Get a price</a></li>
+          <li><a href="/review/">Leave a review</a></li>
+          <li><a href="/privacy/">Privacy notice</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Talk to us</h2>
+        <ul>
+          <li><a href="tel:+447949937023">07949 937023</a></li>
+          <li><a href="mailto:info@dorabel.co.uk">info@dorabel.co.uk</a></li>
+          <li><a href="mailto:support@dorabel.co.uk">support@dorabel.co.uk</a></li>
+          <li>8 Kestrel Grove, Boroughbridge,<br>York YO51 9RX</li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">&copy; <span id="year">2026</span> Dorabel International Limited. Registered in England and Wales, company number 16947409. Registered office: 8 Kestrel Grove, Boroughbridge, York YO51 9RX.</p>
+  </div>
+</footer>
+<div class="consent" id="consent" role="region" aria-label="Cookie choice" hidden>
+  <p>Can we use Google Analytics to see which pages people use? It sets cookies. The site works the same either way. <a href="/privacy/#cookies">More in the privacy notice</a>.</p>
+  <div class="consent-actions"><button class="btn" type="button" data-consent="yes">Accept</button><button class="btn btn-line" type="button" data-consent="no">No thanks</button></div>
+</div>
+<script>window.DORABEL = { ga: "G-34FNNN5H9Y", tawk: "6980c0d53c76db1c37e37bfc/1jgff2hf1" };</script>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

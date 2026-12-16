@@ -1,5 +1,8 @@
 # Dorabel International: rebrand files
 
+Live preview: https://dorabel-international.netlify.app (Netlify project `dorabel-international`).
+To publish a change: run `python3 -I _build/build.py`, commit, push, then `npx netlify-cli deploy --prod --dir site`.
+
 - `site/`: the new website. Upload the contents of this folder to the web root of dorabel.co.uk (it replaces the old build). Pages live in folders, so /services, /about and /quote work without rewrite rules. `.htaccess` sends the old /booking, /contact and .html addresses to the new pages and turns off the file listings.
 - `_build/build.py`: rebuilds every page from one file. Edit copy there, then run `python3 -I _build/build.py`.
 - `carousel/carousel.html`: 7-slide launch carousel. Open it in Chrome and press "Export all slides as PNG".
